@@ -4,6 +4,7 @@
 > 4인 팀 (에이전트 / 백엔드 / 프론트엔드 / **본인: EDA·분석 엔진**) · 2026.09 ~ 10
 
 **핵심 결과 (팀)**: 춘천 7,393칸 → 긴급방문 55칸, 강남 698칸 → 13칸으로 방문 범위 98~99% 압축. 6개월 내내 위축된 칸이 무작위 대비 7~10배
+**수상**: BITAmin Winter Conference 최우수상
 **원본**: [팀 레포](https://github.com/Jinx921/26-2_BITAminB5) · [배포](https://bigcontest-production.up.railway.app)
 
 ![표지](images/01_cover.png)
